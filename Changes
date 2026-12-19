@@ -2,6 +2,10 @@ Revision history for Perl extension FormValidator::Lite
 
 {{$NEXT}}
 
+    - Require Perl 5.24 or later (the Perl toolchain minimum).
+    - CI: test on Perl 5.44, 5.42 and 5.24; pin GitHub Actions by SHA and
+      add Dependabot to keep them updated.
+
 0.41 2021-08-14T12:06:08Z
 
     - Add 'flag' rule(toshisugimo)

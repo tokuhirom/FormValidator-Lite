@@ -4,7 +4,7 @@ requires 'Email::Valid';
 requires 'Email::Valid::Loose';
 requires 'Filter::Util::Call';
 requires 'Scalar::Util', '1.19';
-requires 'perl', '5.008001';
+requires 'perl', '5.024';
 
 on configure => sub {
     requires 'Module::Build::Tiny', '0.035';

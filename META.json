@@ -48,7 +48,7 @@
             "Email::Valid::Loose" : "0",
             "Filter::Util::Call" : "0",
             "Scalar::Util" : "1.19",
-            "perl" : "5.008001"
+            "perl" : "5.024"
          }
       },
       "test" : {
